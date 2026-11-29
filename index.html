@@ -150,7 +150,18 @@ p{margin:0}
 .detalle-codigo{font:13px var(--sans);letter-spacing:.14em;color:var(--suave)}
 .detalle-nombre{font-size:clamp(26px,3vw,38px)}
 .detalle-tono{font:15px var(--sans);color:var(--suave)}
-.detalle-pedir{margin-top:14px;font:14px var(--sans);color:var(--suave)}
+.detalle-colores{margin-top:8px;padding:14px 0 0;min-width:0;border-top:1px solid var(--borde);border-bottom:1px solid var(--borde)}
+.detalle-label{font:13px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--suave)}
+.detalle-minis{display:flex;gap:8px;padding:10px 4px 12px;margin:0 -4px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:var(--borde) transparent;-webkit-overflow-scrolling:touch}
+.mini{flex:none;scroll-snap-align:center}
+.mini.nuevo-tono{margin-left:10px;position:relative}
+.mini.nuevo-tono::before{content:"";position:absolute;left:-10px;top:15%;bottom:15%;width:1px;background:var(--borde)}
+.mini{width:48px;aspect-ratio:3/4;border:0;padding:0;border-radius:8px;overflow:visible;cursor:pointer;background:var(--crema-2);opacity:.65;outline-offset:2px;transition:opacity .25s,box-shadow .25s}
+.mini img{width:100%;height:100%;object-fit:cover;display:block;border-radius:8px}
+.mini:hover{opacity:.9}
+.mini[aria-current="true"]{opacity:1;box-shadow:0 0 0 2px var(--papel),0 0 0 3.5px var(--vino)}
+.detalle-foto img{transition:opacity .25s}
+.detalle-pedir{margin-top:10px;font:14px var(--sans);color:var(--suave)}
 .detalle-acciones{display:flex;flex-direction:column;gap:10px}
 .detalle-acciones .boton{justify-content:flex-start}
 .cerrar,.nav-foto{position:absolute;display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,250,243,.92);color:var(--vino);cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.12)}
@@ -256,6 +267,10 @@ p{margin:0}
 <p class="detalle-codigo"></p>
 <h3 class="detalle-nombre" id="d-nombre"></h3>
 <p class="detalle-tono"></p>
+<div class="detalle-colores">
+<p class="detalle-label">Más colores</p>
+<div class="detalle-minis" role="group" aria-label="Todos los collares"></div>
+</div>
 <p class="detalle-pedir">Pídelo por WhatsApp:</p>
 <div class="detalle-acciones">
 <a class="boton boton-lleno" data-wa="573007783299" href="https://wa.me/573007783299" target="_blank" rel="noopener"><img src="whatsapp.svg" width="24" height="24" alt=""> Pedir en Colombia</a>
@@ -268,7 +283,7 @@ p{margin:0}
 <script>
 (()=>{const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
 const quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const raiz=document.documentElement,portada=$('.portada'),aviso=$('.aviso'),flot=$('.flotante'),contacto=$('#contacto');
+let elegirTono=null;const raiz=document.documentElement,portada=$('.portada'),aviso=$('.aviso'),flot=$('.flotante'),contacto=$('#contacto');
 
 /* Aviso + botón flotante */
 const medir=()=>{raiz.style.setProperty('--aviso-h',(aviso&&aviso.classList.contains('visible')?aviso.offsetHeight:0)+'px');raiz.style.setProperty('--aviso-alto',(aviso?aviso.offsetHeight:0)+'px')};
@@ -299,7 +314,7 @@ const elegir=(k,foco,usuario=true)=>{tabs.forEach((t,j)=>{const on=j===k;t.setAt
 if(!usuario)return;if(foco)tabs[k].focus({preventScroll:true});const bt=tabs[k];lista.scrollTo({left:bt.offsetLeft-lista.clientWidth/2+bt.offsetWidth/2,behavior:quieto?'auto':'smooth'});
 const pegado=lista.getBoundingClientRect().top<=parseFloat(getComputedStyle(lista).top)+1;if(region&&pegado&&region.getBoundingClientRect().top<0)$('#t-coleccion').scrollIntoView({behavior:quieto?'auto':'smooth'})};
 tabs.forEach((t,j)=>{t.addEventListener('click',()=>elegir(j));t.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();elegir((j+d+tabs.length)%tabs.length,true)}else if(e.key==='Home'){e.preventDefault();elegir(0,true)}else if(e.key==='End'){e.preventDefault();elegir(tabs.length-1,true)}})});
-elegir(0,false,false)}
+elegir(0,false,false);elegirTono=elegir}
 
 /* Colores de personalización */
 const box=$('.colores');if(box){const fotos=$$('.color-foto',box),puntos=$$('.punto',box),nombre=$('.colores-nombre',box);let i=0,t=null,visible=true,encima=false;
@@ -312,18 +327,22 @@ if('IntersectionObserver'in window)new IntersectionObserver(es=>{visible=es[0].i
 seguir()}
 
 /* Detalle del collar */
-const dlg=$('.detalle');if(dlg&&dlg.showModal){const img=$('.detalle-foto img',dlg),cod=$('.detalle-codigo',dlg),nom=$('.detalle-nombre',dlg),ton=$('.detalle-tono',dlg),wa=$$('[data-wa]',dlg);
-let grupo=[],pos=0,origen=null;
-const pintar=()=>{const d=grupo[pos].dataset;img.src=d.img;img.alt=d.nombre;cod.textContent=d.codigo;nom.textContent=d.nombre;ton.textContent='Tonos: '+d.tono.toLowerCase();
+const dlg=$('.detalle');if(dlg&&dlg.showModal){const img=$('.detalle-foto img',dlg),cod=$('.detalle-codigo',dlg),nom=$('.detalle-nombre',dlg),ton=$('.detalle-tono',dlg),wa=$$('[data-wa]',dlg),caja=$('.detalle-minis',dlg);
+const paneles=$$('.productos.tono'),todos=$$('.producto-btn');let pos=0,origen=null;
+todos.forEach((g,k)=>{const b=document.createElement('button');b.type='button';b.className='mini';if(k>0&&g.closest('.productos')!==todos[k-1].closest('.productos'))b.classList.add('nuevo-tono');
+b.setAttribute('aria-label',g.dataset.codigo+' '+g.dataset.nombre);b.title=g.dataset.nombre;b.innerHTML='<img src="'+g.dataset.img+'" alt="" width="48" height="64" loading="lazy">';b.addEventListener('click',()=>{pos=k;pintar()});caja.appendChild(b)});
+const minis=$$('.mini',caja);
+const pintar=(suave=true)=>{const d=todos[pos].dataset;img.src=d.img;img.alt=d.nombre;cod.textContent=d.codigo;nom.textContent=d.nombre;ton.textContent='Tonos: '+d.tono.toLowerCase();
+minis.forEach((m,k)=>m.setAttribute('aria-current',k===pos));const m=minis[pos];caja.scrollTo({left:m.offsetLeft-caja.clientWidth/2+m.offsetWidth/2,behavior:suave&&!quieto?'smooth':'auto'});
 const msg='Hola, me interesa el collar '+d.codigo+' '+d.nombre+' de Clamarios.';wa.forEach(a=>a.href='https://wa.me/'+a.dataset.wa+'?text='+encodeURIComponent(msg))};
-const abrir=btn=>{origen=btn;grupo=$$('.producto-btn',btn.closest('.productos'));pos=grupo.indexOf(btn);pintar();dlg.showModal();document.body.style.overflow='hidden'};
-const mover=d=>{pos=(pos+d+grupo.length)%grupo.length;pintar()};
-$$('.producto-btn').forEach(b=>b.addEventListener('click',()=>abrir(b)));
+const abrir=btn=>{origen=btn;pos=todos.indexOf(btn);minis.forEach(m=>{m.querySelector('img').loading='eager'});dlg.showModal();pintar(false);document.body.style.overflow='hidden'};
+const mover=d=>{pos=(pos+d+todos.length)%todos.length;pintar()};
+todos.forEach(b=>b.addEventListener('click',()=>abrir(b)));
 $('.cerrar',dlg).addEventListener('click',()=>dlg.close());
 $('.nav-foto.prev',dlg).addEventListener('click',()=>mover(-1));$('.nav-foto.next',dlg).addEventListener('click',()=>mover(1));
 dlg.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')mover(-1);if(e.key==='ArrowRight')mover(1)});
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
-dlg.addEventListener('close',()=>{document.body.style.overflow='';if(origen)origen.focus({preventScroll:true})});
+dlg.addEventListener('close',()=>{document.body.style.overflow='';const actual=todos[pos];if(elegirTono&&actual)elegirTono(paneles.indexOf(actual.closest('.productos')),false,false);if(actual)actual.focus({preventScroll:true})});
 let x0=null;const foto=$('.detalle-foto',dlg);foto.addEventListener('pointerdown',e=>{x0=e.clientX});foto.addEventListener('pointerup',e=>{if(x0!==null){const dx=e.clientX-x0;if(Math.abs(dx)>40)mover(dx<0?1:-1)}x0=null})}
 })();
 </script>
