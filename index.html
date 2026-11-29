@@ -242,7 +242,7 @@ p{margin:0}
 <p class="pregunta">¿Te gustaría otra combinación de colores o un largo diferente?</p>
 <p class="bajada">También puedes pedir tu collar con aretes y pulsera a juego.</p>
 <div class="acciones">
-<a class="boton boton-lleno" href="#contacto">Contáctanos para ver más opciones</a>
+<a class="boton boton-lleno" href="#contacto" data-mensaje="Hola, me interesa un collar personalizado de Clamarios: https://www.clamarios.co/personalizados/">Contáctanos para ver más opciones</a>
 </div>
 
 </div>
@@ -303,6 +303,9 @@ addEventListener('scroll',revisar,{passive:true});addEventListener('resize',revi
 $$('a[href="#t-coleccion"]').forEach(l=>l.addEventListener('click',()=>mostrarAviso(true)));
 revisar();
 const movil=matchMedia('(max-width:424.98px)');
+const btnsContacto=$$('.contacto-btn');btnsContacto.forEach(a=>a.dataset.base=a.getAttribute('href'));
+const mensajeContacto=t=>btnsContacto.forEach(a=>a.href=a.dataset.base+(t?'?text='+encodeURIComponent(t):''));
+$$('a[href="#contacto"]').forEach(l=>l.addEventListener('click',()=>mensajeContacto(l.dataset.mensaje||'')));
 const saltar=sel=>{const ir=()=>{const h=document.querySelector(sel);if(!h)return;const a=aviso?aviso.offsetHeight:0;scrollTo({top:h.getBoundingClientRect().top+scrollY-a-8,behavior:'instant'})};requestAnimationFrame(ir);setTimeout(ir,150);setTimeout(ir,450)};
 const body=document.body,vistaDe=h=>/personaliza/.test(h)?'personalizacion':'coleccion';
 const ponerVista=v=>{if(body.dataset.vista===v)return;body.dataset.vista=v;medir()};
