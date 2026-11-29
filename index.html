@@ -305,8 +305,8 @@ const ponerVista=v=>{if(body.dataset.vista===v)return;body.dataset.vista=v;medir
 ponerVista(vistaDe(location.hash));
 $$('a[data-vista],a[href="#t-coleccion"]').forEach(l=>l.addEventListener('click',e=>{const v=l.dataset.vista||'coleccion';if(!movil.matches){return}
 const cambia=body.dataset.vista!==v;ponerVista(v);if(cambia&&l.dataset.vista){e.preventDefault();history.pushState({vista:v},'',l.getAttribute('href'));
-requestAnimationFrame(()=>document.querySelector(l.getAttribute('href')).scrollIntoView({behavior:'auto'}))}}));
-addEventListener('popstate',()=>{if(!movil.matches)return;const v=vistaDe(location.hash);ponerVista(v);if(v==='personalizacion'||location.hash==='#t-coleccion')requestAnimationFrame(()=>{const t=document.querySelector(v==='personalizacion'?'#t-personaliza':'#t-coleccion');t&&t.scrollIntoView({behavior:'auto'})})});
+requestAnimationFrame(()=>document.querySelector(l.getAttribute('href')).scrollIntoView({behavior:'instant'}))}}));
+addEventListener('popstate',()=>{if(!movil.matches)return;const v=vistaDe(location.hash);ponerVista(v);if(v==='personalizacion'||location.hash==='#t-coleccion')requestAnimationFrame(()=>{const t=document.querySelector(v==='personalizacion'?'#t-personaliza':'#t-coleccion');t&&t.scrollIntoView({behavior:'instant'})})});
 $$('a[href="#contacto"]').forEach(l=>l.addEventListener('click',e=>{if(!contacto||!movil.matches)return;e.preventDefault();
 const yaAbierto=contacto.classList.contains('abierta');contacto.classList.add('abierta');
 requestAnimationFrame(()=>{contacto.scrollIntoView({behavior:quieto?'auto':'smooth'});history.replaceState(null,'','#contacto');revisar()});if(!yaAbierto)contacto.setAttribute('tabindex','-1');setTimeout(()=>contacto.focus({preventScroll:true}),quieto?0:600)}));
