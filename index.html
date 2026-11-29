@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Accesorios Clamarios · Collares hechos a mano</title>
 <meta name="description" content="Collares hechos a mano y sin piezas metálicas, por Claudia Rivera. Mira la colección por tonos y pide el tuyo por WhatsApp.">
@@ -119,8 +120,11 @@ p{margin:0}
 @media (max-width:420px){.descargar .boton{font-size:14px;padding:12px 18px;letter-spacing:.02em}}
 
 /* Contacto */
+.contacto:focus{outline:none}
 .contacto{background:var(--crema-2);text-align:center;padding-bottom:calc(clamp(48px,8vw,96px) + env(safe-area-inset-bottom))}
 .contacto .bajada{margin:0 auto}
+@media (max-width:424.98px){.js .contacto:not(.abierta){display:none}.contacto.abierta{animation:abreContacto .5s cubic-bezier(.2,.8,.2,1)}}
+@keyframes abreContacto{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .contactos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px;max-width:780px;margin:28px auto 0}
 .contacto-btn{display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 18px;border-radius:14px;background:var(--vino);color:#fff;text-decoration:none;text-align:left;transition:background .25s,box-shadow .25s,transform .15s}
 .contacto-btn:hover{background:var(--vino-2);box-shadow:0 8px 20px rgba(85,43,50,.22)}
@@ -270,10 +274,15 @@ const raiz=document.documentElement,portada=$('.portada'),aviso=$('.aviso'),flot
 const medir=()=>{raiz.style.setProperty('--aviso-h',(aviso&&aviso.classList.contains('visible')?aviso.offsetHeight:0)+'px');raiz.style.setProperty('--aviso-alto',(aviso?aviso.offsetHeight:0)+'px')};
 const mostrarAviso=v=>{if(!aviso)return;aviso.classList.toggle('visible',v);aviso.setAttribute('aria-hidden',String(!v));medir()};
 const revisar=()=>{const pasado=scrollY>(portada?portada.offsetTop+portada.offsetHeight*.55:200);mostrarAviso(pasado);
-if(flot){const enContacto=contacto&&contacto.getBoundingClientRect().top<innerHeight*.85;flot.classList.toggle('visible',pasado&&!enContacto)}};
+if(flot){const enContacto=contacto&&contacto.offsetParent!==null&&contacto.getBoundingClientRect().top<innerHeight*.85;flot.classList.toggle('visible',pasado&&!enContacto)}};
 addEventListener('scroll',revisar,{passive:true});addEventListener('resize',revisar);
 $$('a[href="#t-coleccion"]').forEach(l=>l.addEventListener('click',()=>mostrarAviso(true)));
 revisar();
+const movil=matchMedia('(max-width:424.98px)');
+$$('a[href="#contacto"]').forEach(l=>l.addEventListener('click',e=>{if(!contacto||!movil.matches)return;e.preventDefault();
+const yaAbierto=contacto.classList.contains('abierta');contacto.classList.add('abierta');
+requestAnimationFrame(()=>{contacto.scrollIntoView({behavior:quieto?'auto':'smooth'});history.replaceState(null,'','#contacto');revisar()});if(!yaAbierto)contacto.setAttribute('tabindex','-1');setTimeout(()=>contacto.focus({preventScroll:true}),quieto?0:600)}));
+if(location.hash==='#contacto'&&contacto)contacto.classList.add('abierta');
 
 /* Colibrí */
 const b=$('.bird');if(portada&&b&&!quieto){let r=0;
