@@ -192,11 +192,15 @@ p{margin:0}
 .nav-foto{top:50%;margin-top:-22px}
 .nav-foto.prev{left:12px}.nav-foto.next{right:12px}
 @media (max-width:719px){
-.detalle{width:100%;max-width:100%;max-height:100svh;height:100svh;border-radius:0;overflow-y:auto}
-.detalle[open]{grid-template-columns:minmax(0,1fr);align-content:start}
-.detalle-foto{max-height:none}
-.detalle-info{padding:22px var(--lado) calc(28px + env(safe-area-inset-bottom))}
-.cerrar{position:fixed;top:max(12px,env(safe-area-inset-top))}
+.detalle{width:100%;max-width:100%;max-height:100svh;height:100svh;max-height:100dvh;height:100dvh;border-radius:0;overflow-y:auto}
+.detalle[open]{grid-template-columns:minmax(0,1fr);align-content:start;padding-top:calc(60px + env(safe-area-inset-top))}
+.detalle-foto{max-height:none;justify-self:center;aspect-ratio:auto;width:min(90vw,calc((100dvh - 275px - env(safe-area-inset-top)) * .75));height:min(120vw,calc(100dvh - 275px - env(safe-area-inset-top)));border-radius:14px;overflow:hidden}
+.detalle-info{padding:12px 5vw calc(28px + env(safe-area-inset-bottom));gap:4px}
+.detalle-nombre{font-size:26px}
+.detalle-tono{font-size:14px}
+.detalle-colores{margin-top:6px;padding-top:10px}
+.detalle-minis{padding:8px 4px 10px}
+.cerrar{position:fixed;top:max(8px,env(safe-area-inset-top));right:12px;box-shadow:0 2px 10px rgba(0,0,0,.10);border:1px solid var(--borde)}
 }
 
 /* Grilla y tamaños */
@@ -302,7 +306,7 @@ p{margin:0}
 <a class="boton boton-contorno" data-wa="50764651371" href="https://wa.me/50764651371" target="_blank" rel="noopener" style="text-transform:none;letter-spacing:.02em"><img src="whatsapp.svg" width="24" height="24" alt="" style="filter:brightness(.55)"> Escribir desde Panamá</a>
 </div>
 </div>
-<button type="button" class="cerrar" aria-label="Cerrar"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+<button type="button" class="cerrar" aria-label="Cerrar" autofocus><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
 </dialog>
 
 <script>
