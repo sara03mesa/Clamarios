@@ -66,7 +66,7 @@ b.addEventListener('animationend',e=>{if(e.animationName==='flutter'){b.classLis
 </script><script>
 (()=>{const box=document.querySelector('.colores');if(!box)return;
 const fotos=[...box.querySelectorAll('.color-foto')],puntos=[...box.querySelectorAll('.punto')],nombre=box.querySelector('.colores-nombre');
-const quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;let i=0,t=null,visible=false,encima=false;
+const quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;let i=0,t=null,visible=true,encima=false;
 const ir=n=>{i=(n+fotos.length)%fotos.length;fotos.forEach((f,k)=>f.classList.toggle('activa',k===i));puntos.forEach((p,k)=>p.setAttribute('aria-pressed',k===i));nombre.textContent=puntos[i].getAttribute('aria-label')};
 const parar=()=>{clearInterval(t);t=null};
 const seguir=()=>{parar();if(!quieto&&visible&&!encima&&!document.hidden)t=setInterval(()=>ir(i+1),3400)};
@@ -75,5 +75,6 @@ box.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){encima=true;
 box.addEventListener('pointerleave',()=>{encima=false;seguir()});
 document.addEventListener('visibilitychange',seguir);
 new IntersectionObserver(es=>{visible=es[0].isIntersecting;if(visible)fotos.forEach(f=>{const im=f.querySelector('img');im.loading='eager'});seguir()},{threshold:.25}).observe(box);
+seguir();
 })();
 </script></html>
