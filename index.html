@@ -45,6 +45,7 @@ p{margin:0}
 #t-coleccion,#t-personaliza{scroll-margin-top:calc(var(--aviso-alto,60px) + 8px)}
 .ir-seccion{display:none;justify-content:center;margin-top:16px}
 .ir-seccion .boton{text-transform:none;letter-spacing:.02em;font-weight:600}
+@media (max-width:767.98px){.personaliza .colores{width:calc(clamp(220px,100svh - 500px,420px) * .75);margin-top:14px}.personaliza .colores-puntos{margin-top:4px}.personaliza-texto{margin-top:12px;gap:4px}.personaliza-texto .pregunta{font-size:18px}.personaliza .acciones{margin-top:12px}.js .personaliza .ir-seccion{margin-top:12px}}
 @media (max-width:424.98px){.js .ir-seccion{display:flex}.js body[data-vista="personalizacion"] .coleccion,.js body:not([data-vista="personalizacion"]) .personaliza{display:none}.js .coleccion,.js .personaliza{animation:vistaIn .45s ease both;min-height:calc(100vh + 24px)}.js .personaliza .ir-seccion{margin-top:28px}.seccion + .seccion{border-top:0}}
 @keyframes vistaIn{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:none}}
 .coleccion .titulo{text-align:center}
@@ -304,7 +305,7 @@ let elegirTono=null;const raiz=document.documentElement,portada=$('.portada'),av
 const medir=()=>{raiz.style.setProperty('--aviso-h',(aviso&&aviso.classList.contains('visible')?aviso.offsetHeight:0)+'px');raiz.style.setProperty('--aviso-alto',(aviso?aviso.offsetHeight:0)+'px')};
 const mostrarAviso=v=>{if(!aviso)return;aviso.classList.toggle('visible',v);aviso.setAttribute('aria-hidden',String(!v));medir()};
 const revisar=()=>{const pasado=scrollY>(portada?portada.offsetTop+portada.offsetHeight*.55:200);mostrarAviso(pasado);
-if(flot){const enContacto=contacto&&contacto.offsetParent!==null&&contacto.getBoundingClientRect().top<innerHeight*.85;flot.classList.toggle('visible',pasado&&!enContacto)}};
+if(flot){const enContacto=contacto&&contacto.offsetParent!==null&&contacto.getBoundingClientRect().top<innerHeight*.85;const zonaTop=innerHeight-96,zonaIzq=innerWidth-(innerWidth<600?88:190);const tapa=$$('.acciones .boton,.ir-seccion .boton,.descargar .boton').some(el=>{if(!el.offsetParent)return false;const r=el.getBoundingClientRect();return r.bottom>zonaTop&&r.top<innerHeight&&r.right>zonaIzq});flot.classList.toggle('visible',pasado&&!enContacto&&!tapa)}};
 addEventListener('scroll',revisar,{passive:true});addEventListener('resize',revisar);
 $$('a[href="#t-coleccion"]').forEach(l=>l.addEventListener('click',()=>mostrarAviso(true)));
 revisar();
