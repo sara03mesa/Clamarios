@@ -55,6 +55,8 @@ p{margin:0}
 .aviso{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 18px;padding-top:max(10px,env(safe-area-inset-top));background:linear-gradient(90deg,#f1dfbd,#f8ecd3 50%,#f1dfbd);color:var(--vino);font:15px/1.35 var(--serif);text-align:center;border-bottom:1px solid #d3b06b;box-shadow:0 6px 18px rgba(85,43,50,.10);transform:translateY(-110%);opacity:0;transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .45s ease;pointer-events:none}
 .aviso.visible{transform:none;opacity:1}
 .aviso strong{font-weight:normal;border-bottom:1px solid var(--dorado);white-space:nowrap}
+.limitadas{font-style:italic;white-space:nowrap;color:var(--vino-2)}
+.punto-sep{font-style:normal;color:var(--dorado);font-weight:600}
 .flag{display:inline-block;vertical-align:-2px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.15);flex:none}
 
 /* Portada */
@@ -91,6 +93,7 @@ p{margin:0}
 .tonos button[aria-selected="true"]{background:var(--vino);border-color:var(--vino);color:#fff;box-shadow:0 4px 12px rgba(85,43,50,.18)}
 .muestra{width:20px;height:20px;border-radius:50%;flex:none;background:conic-gradient(var(--a) 0 33.3%,var(--b) 0 66.6%,var(--c) 0);box-shadow:0 0 0 2px #fff}
 .productos{list-style:none;margin:16px auto 0;padding:0;width:70%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,22px)}
+@media (max-width:759.98px){.producto:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc((100% - clamp(12px,2vw,22px))/2)}}
 @media (min-width:760px){.productos{width:auto;grid-template-columns:repeat(var(--n),minmax(0,175px));justify-content:center}}
 .productos:focus-visible{outline-offset:8px}
 .tono[hidden]{display:none}
@@ -198,7 +201,7 @@ p{margin:0}
 </head>
 <body>
 <a class="saltar" href="#t-coleccion">Saltar a la colección</a>
-<div class="aviso" aria-hidden="true"><img class="flag" width="24" height="16" src="flag-co.svg" alt=""><span>Por ahora, nuestros collares están disponibles <strong>solo en Colombia</strong></span></div>
+<div class="aviso" aria-hidden="true"><img class="flag" width="24" height="16" src="flag-co.svg" alt=""><span>Por ahora, nuestros collares están disponibles <strong>solo en Colombia</strong><span class="limitadas"><span class="punto-sep" aria-hidden="true"> · </span>Cantidades limitadas</span></span></div>
 
 <header class="portada" id="inicio">
 <div class="portada-logo" role="img" aria-label="Accesorios Clamarios by Claudia Rivera">
