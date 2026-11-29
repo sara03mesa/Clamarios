@@ -1,29 +1,165 @@
-<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Clamarios · Collares hechos a mano</title><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script><style>*{box-sizing:border-box}body{background:#faf4ea;color:#552b32;margin:0;font:17px/1.5 Georgia,serif}main,header{max-width:1150px;margin:auto;padding:24px 5%}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #d9c6ad}header img{width:74px}a{color:inherit;text-underline-offset:4px}small,header a,article a,.button{font:14px/1.5 Arial,sans-serif}section.hero{display:grid;grid-template-columns:1fr .8fr;align-items:center;gap:5%;margin-bottom:64px}.hero img{width:100%;max-height:540px;object-fit:contain}h1,h2,h3{line-height:1.04;font-weight:normal}h1{font-size:clamp(50px,7vw,92px);margin:20px 0 30px}h2{font-size:40px}h3{font-size:26px;margin:8px 0}article p{margin:10px 0}.button{display:inline-block;background:#552b32;color:white;padding:13px 20px;text-decoration:none}section.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}article img{width:100%;display:block;margin-bottom:18px}footer{margin-top:48px;border-top:1px solid #d9c6ad;padding:24px 0}footer a{margin-right:20px}@media(max-width:650px){section.hero{grid-template-columns:1fr;gap:28px}.hero img{max-height:360px}section.grid{grid-template-columns:1fr}article{margin-bottom:22px}}
-.brand{display:flex;align-items:center;gap:20px}.brand img{width:110px}.brand h1{font-size:clamp(28px,5vw,66px)}nav{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}.region{padding:25px 0;border-bottom:1px solid #d9c6ad}.region h2{margin:0;font-size:31px}.set{display:flex;align-items:center;gap:22px;margin-top:32px}.set img{width:40%;max-width:245px}.set h2{font-size:32px}.grid article{min-width:0}.grid article h3{font-size:clamp(16px,2vw,26px)}@media(max-width:650px){section.grid{grid-template-columns:repeat(3,1fr);gap:8px}.set{flex-wrap:wrap}.set img{width:100%;max-width:320px}} .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(155px,100%),1fr));gap:16px;margin:22px 0}.gallery img{width:100%;border-radius:10px}
-.choose{font-size:clamp(24px,4vw,34px);margin:24px 0 10px}
-.countries{position:sticky;top:0;z-index:2;background:#faf4ea;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:10px 0;margin:0 0 10px}
-.countries a{display:flex;flex-direction:column;align-items:flex-start;padding:12px 16px;border:1px solid #947477;border-radius:6px;color:#552b32;text-decoration:none;font:22px Georgia,serif}
-.countries small{margin-top:3px}
-main:has(#panama:target) .countries [href="#panama"],main:has(#colombia:target) .countries [href="#colombia"]{background:#552b32;color:white}
-.region{display:block;scroll-margin-top:100px}.region:target{display:block}.region h2{margin:0 0 28px}.region>.gallery{margin-bottom:36px}
-main:not(:has(.region:target)) .set{display:none}
-main:has(#panama:target) footer p:has([href*="573007"]),main:has(#colombia:target) footer p:has([href*="5076465"]){display:none}
-.gallery{grid-template-columns:repeat(auto-fill,minmax(min(155px,100%),1fr))}
-@media(max-width:650px){.grid.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.countries a{font-size:20px}}
-.contact{display:inline-flex;align-items:center;gap:12px;padding:12px 20px;background:#552b32;color:white;text-decoration:none;border-radius:6px}.contact small{display:block}.intro h2{font-size:clamp(25px,4vw,36px);margin:16px 0 10px}.intro p{margin:4px 0}.intro i{font-size:16px}.choose{margin-top:18px}.customize,.home-message{padding:12px 0}.customize p,.home-message p{margin:4px 0}main:has(.region:target) .home-message{display:none}.countries a[href="#colombia"] small{background:#552b32;color:#fff;padding:1px 7px;border-radius:3px}.flag{display:inline-block;vertical-align:-2px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.15)}html{scroll-behavior:smooth}
-.portada{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:4svh 0 8svh;position:relative;margin-top:-24px}
-.portada-logo{position:relative;width:min(84vw,60svh,460px);aspect-ratio:1}
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Accesorios Clamarios · Collares hechos a mano</title>
+<meta name="description" content="Collares hechos a mano y sin piezas metálicas, por Claudia Rivera. Mira la colección por tonos y pide el tuyo por WhatsApp.">
+<meta name="theme-color" content="#faf4ea">
+<link rel="canonical" href="https://www.clamarios.co/">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:site_name" content="Accesorios Clamarios">
+<meta property="og:title" content="Accesorios Clamarios · Collares hechos a mano">
+<meta property="og:description" content="Collares hechos a mano y sin piezas metálicas, por Claudia Rivera. Mira la colección por tonos y pide el tuyo por WhatsApp.">
+<meta property="og:url" content="https://www.clamarios.co/">
+<meta property="og:image" content="https://www.clamarios.co/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="logo-base.webp" type="image/webp">
+<link rel="preload" as="image" href="colibri.webp" type="image/webp">
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script>
+<style>
+:root{--crema:#faf4ea;--crema-2:#f4eadb;--papel:#fffaf3;--vino:#552b32;--vino-2:#6b3840;--suave:#7a5c60;--borde:#e3d3bc;--dorado:#b8873a;
+--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--serif:Georgia,"Times New Roman",serif;
+--ancho:1120px;--lado:clamp(16px,5vw,40px);--radio:12px;--aviso-h:0px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--crema);color:var(--vino);font:clamp(16px,1.05vw + 12px,18px)/1.6 var(--serif);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--vino);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-weight:normal;line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0}
+.saltar{position:absolute;left:12px;top:-60px;z-index:100;background:var(--vino);color:#fff;padding:10px 16px;border-radius:8px;font:15px var(--sans);text-decoration:none;transition:top .2s}
+.saltar:focus{top:12px}
+.contenedor{max-width:var(--ancho);margin:0 auto;padding:0 var(--lado)}
+.seccion{padding:clamp(48px,8vw,96px) 0;scroll-margin-top:calc(var(--aviso-h) + 8px)}
+.seccion + .seccion{border-top:1px solid var(--borde)}
+.titulo{font-size:clamp(30px,4.2vw,44px);margin-bottom:10px}
+.bajada{color:var(--suave);font:clamp(15px,1vw + 10px,17px)/1.5 var(--sans);max-width:60ch}
+
+/* Aviso superior */
+.aviso{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 18px;padding-top:max(10px,env(safe-area-inset-top));background:linear-gradient(90deg,#f1dfbd,#f8ecd3 50%,#f1dfbd);color:var(--vino);font:15px/1.35 var(--serif);text-align:center;border-bottom:1px solid #d3b06b;box-shadow:0 6px 18px rgba(85,43,50,.10);transform:translateY(-110%);opacity:0;transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .45s ease;pointer-events:none}
+.aviso.visible{transform:none;opacity:1}
+.aviso strong{font-weight:normal;border-bottom:1px solid var(--dorado);white-space:nowrap}
+.flag{display:inline-block;vertical-align:-2px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.15);flex:none}
+
+/* Portada */
+.portada{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:max(4svh,24px) var(--lado) max(10svh,72px);position:relative}
+.portada-logo{position:relative;width:min(84vw,58svh,460px);aspect-ratio:1}
 .portada-base{width:100%;height:100%;display:block;animation:logoIn 1.2s cubic-bezier(.2,.7,.2,1) both}
 .bird-wrap{position:absolute;left:23.126%;top:14.753%;width:53.828%;animation:flyIn 2.1s cubic-bezier(.25,.6,.25,1) .55s both}
 .bird-follow{transition:transform .9s cubic-bezier(.2,.7,.2,1);transform:translate(calc(var(--mx,0)*14px),calc(var(--my,0)*10px)) rotate(calc(var(--mx,0)*-2deg))}
 .bird{position:relative;cursor:pointer;animation:hover 3.4s ease-in-out 2.65s infinite;-webkit-tap-highlight-color:transparent}
 .bird img{width:100%;height:auto;display:block;filter:drop-shadow(0 6px 6px rgba(85,43,50,.08))}
-.bird.ready{animation-delay:0s}.bird.flutter{animation:flutter .9s ease-in-out}
+.bird.ready{animation-delay:0s}
+.bird.flutter{animation:flutter .9s ease-in-out}
 .spark{position:absolute;width:9%;aspect-ratio:1;margin:-4.5% 0 0 -4.5%;pointer-events:none;opacity:0;background:radial-gradient(circle,#fff 0 12%,transparent 13%),conic-gradient(from 45deg,transparent 0 20%,#fff 22% 28%,transparent 30% 45%,#fff 47% 53%,transparent 55% 70%,#fff 72% 78%,transparent 80% 95%,#fff 97% 100%);-webkit-mask:radial-gradient(circle,#000 0 30%,transparent 62%);mask:radial-gradient(circle,#000 0 30%,transparent 62%);animation:twinkle 4.8s ease-in-out 3.2s infinite}
-.portada-title{font-size:clamp(30px,5.2vw,54px);margin:1.2svh 0 2.4svh;animation:fadeUp 1s ease 1.9s both}
-.portada-cta{display:inline-block;padding:13px 28px;border:1px solid #552b32;border-radius:999px;color:#552b32;text-decoration:none;font:15px/1.2 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;transition:background .3s,color .3s;animation:fadeUp 1s ease 2.2s both}
-.portada-cta:hover,.portada-cta:focus-visible{background:#552b32;color:#fff}
-.portada-down{position:absolute;bottom:2.5svh;left:50%;margin-left:-13px;color:#947477;animation:fadeUp 1s ease 2.8s both,nudge 2.4s ease-in-out 3.8s infinite}
+.portada-title{font-size:clamp(30px,5.2vw,54px);margin:clamp(8px,1.5svh,16px) 0 clamp(16px,3svh,28px);animation:fadeUp 1s ease 1.9s both}
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 26px;border-radius:999px;font:600 15px/1.2 var(--sans);letter-spacing:.04em;text-decoration:none;cursor:pointer;transition:background .25s,color .25s,border-color .25s,box-shadow .25s,transform .15s}
+.boton:active{transform:scale(.98)}
+.boton-contorno{border:1px solid var(--vino);background:transparent;color:var(--vino);text-transform:uppercase;letter-spacing:.08em;font-weight:500}
+.boton-contorno:hover{background:var(--vino);color:#fff}
+.boton-lleno{border:1px solid var(--vino);background:var(--vino);color:#fff}
+.boton-lleno:hover{background:var(--vino-2);box-shadow:0 6px 16px rgba(85,43,50,.22)}
+.portada-cta{animation:fadeUp 1s ease 2.2s both}
+.portada-down{position:absolute;bottom:max(2.5svh,12px);left:50%;width:44px;height:44px;margin-left:-22px;display:grid;place-items:center;color:var(--suave);animation:fadeUp 1s ease 2.8s both,nudge 2.4s ease-in-out 3.8s infinite}
+
+/* Beneficios */
+.beneficios{list-style:none;margin:0 auto;padding:0 var(--lado) clamp(8px,2vw,16px);max-width:var(--ancho);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,2vw,24px);text-align:center}
+.beneficios li{display:flex;flex-direction:column;align-items:center;gap:8px;padding:18px 8px;border-top:1px solid var(--borde);border-bottom:1px solid var(--borde);font:clamp(13px,.6vw + 10px,16px)/1.3 var(--sans);color:var(--vino)}
+.beneficios svg{color:var(--dorado)}
+
+/* Colección */
+.tonos{position:sticky;top:var(--aviso-h);z-index:5;display:flex;gap:10px;margin:24px calc(var(--lado) * -1) 8px;padding:12px var(--lado);background:var(--crema);background:color-mix(in srgb,var(--crema) 94%,transparent);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity}
+.tonos::-webkit-scrollbar{display:none}
+.tonos button{flex:none;scroll-snap-align:center;display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:8px 18px 8px 10px;border:1px solid var(--borde);border-radius:999px;background:var(--papel);font:16px/1.2 var(--serif);cursor:pointer;transition:background .3s,border-color .3s,color .3s,box-shadow .3s}
+.tonos button:hover{border-color:var(--suave)}
+.tonos button[aria-selected="true"]{background:var(--vino);border-color:var(--vino);color:#fff;box-shadow:0 4px 12px rgba(85,43,50,.18)}
+.muestra{width:20px;height:20px;border-radius:50%;flex:none;background:conic-gradient(var(--a) 0 33.3%,var(--b) 0 66.6%,var(--c) 0);box-shadow:0 0 0 2px #fff}
+.productos{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2.4vw,28px)}
+.productos:focus-visible{outline-offset:8px}
+.tono[hidden]{display:none}
+.tono.entra{animation:tonoIn .45s ease both}
+.producto-btn{all:unset;box-sizing:border-box;display:flex;flex-direction:column;width:100%;cursor:zoom-in;border-radius:var(--radio)}
+.producto-btn:focus-visible{outline:2px solid var(--vino);outline-offset:4px}
+.producto-foto{display:block;aspect-ratio:3/4;overflow:hidden;border-radius:var(--radio);background:var(--crema-2)}
+.producto-foto img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.producto-codigo{margin-top:12px;font:12px/1.3 var(--sans);letter-spacing:.12em;color:var(--suave)}
+.producto-nombre{margin-top:2px;font:clamp(16px,.8vw + 12px,20px)/1.25 var(--serif)}
+@media (hover:hover){.producto-btn:hover .producto-foto img{transform:scale(1.04)}}
+
+/* Personalización */
+.personaliza .contenedor{display:flex;flex-direction:column;align-items:center;text-align:center}
+.personaliza .bajada{margin:0 auto}
+.colores{width:min(100%,400px);margin-top:28px}
+.colores-marco{position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:var(--radio);background:var(--crema-2)}
+.color-foto{position:absolute;inset:0;opacity:0;transition:opacity 1.3s ease}
+.color-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.color-foto.activa{opacity:1}
+.colores-puntos{display:flex;justify-content:center;gap:6px;margin-top:10px}
+.punto{position:relative;width:44px;height:44px;border:0;padding:0;background:none;cursor:pointer;border-radius:50%}
+.punto::before{content:"";position:absolute;inset:10px;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px var(--crema),0 0 0 3px transparent;transition:box-shadow .4s,transform .4s}
+.punto[aria-pressed="true"]::before{box-shadow:0 0 0 2px var(--crema),0 0 0 3px var(--vino);transform:scale(1.08)}
+.colores-nombre{margin:2px 0 0;font:14px/1.4 var(--sans);letter-spacing:.06em;color:var(--suave);min-height:1.4em}
+.personaliza-texto{margin-top:28px;max-width:46ch;display:flex;flex-direction:column;align-items:center;gap:6px}
+.personaliza-texto .pregunta{font-size:clamp(19px,1.2vw + 13px,23px);line-height:1.35}
+.acciones{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:18px}
+.descarga{display:inline-flex;align-items:center;gap:8px;min-height:44px;font:15px var(--sans);color:var(--vino)}
+
+/* Contacto */
+.contacto{background:var(--crema-2);text-align:center}
+.contacto .bajada{margin:0 auto}
+.contactos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px;max-width:640px;margin:28px auto 0}
+.contacto-btn{display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 18px;border-radius:14px;background:var(--vino);color:#fff;text-decoration:none;text-align:left;transition:background .25s,box-shadow .25s,transform .15s}
+.contacto-btn:hover{background:var(--vino-2);box-shadow:0 8px 20px rgba(85,43,50,.22)}
+.contacto-btn:active{transform:scale(.98)}
+.contacto-btn>span{display:flex;flex-direction:column;font:17px/1.25 var(--serif)}
+.contacto-btn small{font:14px/1.3 var(--sans);opacity:.85;margin-top:2px}
+.contacto-btn .flecha{margin-left:auto;opacity:.7}
+.pie{padding:28px var(--lado) calc(28px + env(safe-area-inset-bottom));text-align:center;font:13px/1.5 var(--sans);color:var(--suave)}
+
+/* Botón flotante */
+.flotante{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:40;display:flex;align-items:center;gap:10px;height:56px;padding:0 16px;border-radius:999px;background:var(--vino);color:#fff;text-decoration:none;font:600 15px var(--sans);box-shadow:0 8px 24px rgba(85,43,50,.28);transform:translateY(140%);opacity:0;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .4s}
+.flotante.visible{transform:none;opacity:1}
+.flotante img{width:26px;height:26px}
+@media (max-width:599px){.flotante{width:56px;padding:0;justify-content:center}.flotante .etiqueta{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+
+/* Detalle (lightbox) */
+.detalle{width:min(960px,100%);max-height:100%;margin:auto;padding:0;border:0;border-radius:18px;background:var(--papel);color:var(--vino);box-shadow:0 30px 80px rgba(40,15,20,.35);overflow:hidden}
+.detalle::backdrop{background:rgba(40,18,22,.55);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.detalle[open]{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);animation:abre .35s cubic-bezier(.2,.8,.2,1)}
+.detalle-foto{position:relative;background:var(--crema-2);aspect-ratio:3/4;max-height:86svh}
+.detalle-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.detalle-info{display:flex;flex-direction:column;justify-content:center;gap:10px;padding:clamp(22px,4vw,44px)}
+.detalle-codigo{font:13px var(--sans);letter-spacing:.14em;color:var(--suave)}
+.detalle-nombre{font-size:clamp(26px,3vw,38px)}
+.detalle-tono{font:15px var(--sans);color:var(--suave)}
+.detalle-pedir{margin-top:14px;font:14px var(--sans);color:var(--suave)}
+.detalle-acciones{display:flex;flex-direction:column;gap:10px}
+.detalle-acciones .boton{justify-content:flex-start}
+.cerrar,.nav-foto{position:absolute;display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,250,243,.92);color:var(--vino);cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.cerrar{top:12px;right:12px;z-index:2}
+.nav-foto{top:50%;margin-top:-22px}
+.nav-foto.prev{left:12px}.nav-foto.next{right:12px}
+@media (max-width:719px){
+.detalle{width:100%;max-width:100%;max-height:100svh;height:100svh;border-radius:0;overflow-y:auto}
+.detalle[open]{grid-template-columns:1fr;align-content:start}
+.detalle-foto{max-height:none}
+.detalle-info{padding:22px var(--lado) calc(28px + env(safe-area-inset-bottom))}
+.cerrar{position:fixed;top:max(12px,env(safe-area-inset-top))}
+}
+
+/* Grilla y tamaños */
+@media (min-width:600px){.productos{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1000px){.portada-title{font-size:56px}}
+@media (max-width:520px){.aviso{font-size:14px;padding:9px 12px;padding-top:max(9px,env(safe-area-inset-top));gap:8px}.tonos button{font-size:14px;padding:8px 14px 8px 8px}.muestra{width:17px;height:17px}}
+
 @keyframes logoIn{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
 @keyframes flyIn{0%{opacity:0;transform:translate(70%,-60%) rotate(-9deg) scale(.82)}25%{opacity:1}55%{transform:translate(18%,-14%) rotate(-4deg) scale(.95)}80%{transform:translate(-2%,2%) rotate(1deg)}100%{opacity:1;transform:none}}
 @keyframes hover{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-2.2%) rotate(-1.2deg)}}
@@ -31,38 +167,16 @@ main:has(#panama:target) footer p:has([href*="573007"]),main:has(#colombia:targe
 @keyframes twinkle{0%,62%,100%{opacity:0;transform:scale(.4) rotate(0)}70%{opacity:.95;transform:scale(1) rotate(25deg)}80%{opacity:0;transform:scale(.5) rotate(45deg)}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 @keyframes nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.portada *,.portada{animation:none!important;transition:none!important}.spark{display:none}}
-.colores{width:min(100%,380px);margin-top:1em}
-.colores-marco{position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:10px;background:#efe6d8}
-.color-foto{position:absolute;inset:0;opacity:0;transition:opacity 1.3s ease}
-.color-foto img{width:100%;height:100%;object-fit:cover;display:block}
-.color-foto.activa{opacity:1}
-.colores-puntos{display:flex;justify-content:center;gap:12px;margin-top:14px}
-.punto{width:22px;height:22px;border-radius:50%;border:0;padding:0;background:var(--c);cursor:pointer;box-shadow:0 0 0 2px #faf4ea,0 0 0 3px transparent;transition:box-shadow .4s,transform .4s}
-.punto[aria-pressed="true"]{box-shadow:0 0 0 2px #faf4ea,0 0 0 3px #552b32;transform:scale(1.08)}
-.punto:focus-visible{outline:2px solid #552b32;outline-offset:4px}
-.colores-nombre{text-align:center;margin:8px 0 0;font:14px/1.4 Arial,sans-serif;letter-spacing:.06em;color:#947477}
-@media (prefers-reduced-motion:reduce){.color-foto{transition:none}}
-.personaliza-texto{margin-top:22px}.personaliza-texto p{margin:4px 0}.personaliza-texto .descarga{margin-top:16px}.aviso{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 18px;background:linear-gradient(90deg,#f1dfbd,#f8ecd3 50%,#f1dfbd);color:#552b32;font:15px/1.35 Georgia,serif;text-align:center;border-bottom:1px solid #d3b06b;box-shadow:0 6px 18px rgba(85,43,50,.10);transform:translateY(-110%);opacity:0;transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .45s ease;pointer-events:none}
-.aviso.visible{transform:none;opacity:1}
-.aviso strong{font-weight:normal;border-bottom:1px solid #b8873a;white-space:nowrap}
-.aviso .flag{flex:none}
-#colombia,#personalizacion,#contacto{scroll-margin-top:64px}
-@media(max-width:520px){.aviso{font-size:14px;padding:9px 12px;gap:8px}}
-@media (prefers-reduced-motion:reduce){.aviso{transition:none}}
-.tonos{position:sticky;top:var(--aviso-h,0px);z-index:5;display:flex;gap:10px;margin:18px 0 4px;padding:10px 0;background:#faf4ea;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-.tonos::-webkit-scrollbar{display:none}
-.tonos button{flex:none;display:inline-flex;align-items:center;gap:9px;padding:9px 16px 9px 10px;border:1px solid #d9c6ad;border-radius:999px;background:#fffaf3;color:#552b32;font:16px/1.2 Georgia,serif;cursor:pointer;transition:background .3s,border-color .3s,color .3s,box-shadow .3s}
-.tonos button:hover{border-color:#947477}
-.tonos button[aria-selected="true"]{background:#552b32;border-color:#552b32;color:#fff;box-shadow:0 4px 12px rgba(85,43,50,.18)}
-.tonos button:focus-visible{outline:2px solid #552b32;outline-offset:3px}
-.muestra{width:20px;height:20px;border-radius:50%;flex:none;background:conic-gradient(var(--a) 0 33.3%,var(--b) 0 66.6%,var(--c) 0);box-shadow:0 0 0 2px #fff}
-.tono[hidden]{display:none}
-.tono.entra{animation:tonoIn .45s ease both}
 @keyframes tonoIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-@media(max-width:520px){.tonos{gap:8px;margin-left:-5vw;margin-right:-5vw;padding-left:5vw;padding-right:5vw}.tonos button{font-size:14px;padding:8px 13px 8px 8px}.muestra{width:17px;height:17px}}
-@media (prefers-reduced-motion:reduce){.tono.entra{animation:none}}
-</style><div class="aviso" aria-hidden="true"><img class="flag" width="24" height="16" src="flag-co.svg" alt=""><span>Por ahora, nuestros collares están disponibles <strong>solo en Colombia</strong></span></div><main><section class="portada" id="inicio">
+@keyframes abre{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.spark{display:none}}
+</style>
+</head>
+<body>
+<a class="saltar" href="#colombia">Saltar a la colección</a>
+<div class="aviso" aria-hidden="true"><img class="flag" width="24" height="16" src="flag-co.svg" alt=""><span>Por ahora, nuestros collares están disponibles <strong>solo en Colombia</strong></span></div>
+
+<header class="portada" id="inicio">
 <div class="portada-logo" role="img" aria-label="Accesorios Clamarios by Claudia Rivera">
 <picture><source srcset="logo-base.webp" type="image/webp"><img class="portada-base" src="logo-base.png" width="900" height="900" alt="" fetchpriority="high"></picture>
 <div class="bird-wrap"><div class="bird-follow"><div class="bird" title="¡Hola!">
@@ -71,47 +185,133 @@ main:has(#panama:target) footer p:has([href*="573007"]),main:has(#colombia:targe
 </div></div></div>
 </div>
 <h1 class="portada-title">Collares hechos a mano</h1>
-<a class="portada-cta" href="#colombia">Ver colección</a>
+<a class="boton boton-contorno portada-cta" href="#colombia">Ver colección</a>
 <a class="portada-down" href="#colombia" aria-label="Ir a la colección"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-</section><section class="intro"><p>Collares sin piezas metálicas.</p></section><section class="region" id="colombia"><h2>Colección de collares</h2><div class="tonos" role="tablist" aria-label="Elegir tonos"><button type="button" role="tab" id="tab-arena" aria-controls="tono-arena" aria-selected="true" tabindex="0"><span class="muestra" style="--a:#d9bf94;--b:#f0b48a;--c:#f2c230"></span>Arena, durazno y amarillos</button><button type="button" role="tab" id="tab-rosas" aria-controls="tono-rosas" aria-selected="false" tabindex="-1"><span class="muestra" style="--a:#eaa3b2;--b:#c0262d;--c:#6e1a2b"></span>Rosas, rojos y vinos</button><button type="button" role="tab" id="tab-lilas" aria-controls="tono-lilas" aria-selected="false" tabindex="-1"><span class="muestra" style="--a:#b79ad8;--b:#7fb2e5;--c:#3f8a55"></span>Lilas, azules y verdes</button></div><div class="grid gallery tono" id="tono-arena" role="tabpanel" aria-labelledby="tab-arena" tabindex="0"><article><img loading="lazy" src="colombia-001.jpg" alt="Corazón arena"><small>CL–001</small><h3>Corazón arena</h3></article><article><img loading="lazy" src="colombia-002.jpg" alt="Durazno y marfil"><small>CL–002</small><h3>Durazno y marfil</h3></article><article><img loading="lazy" src="colombia-003.jpg" alt="Amarillo y marfil"><small>CL–003</small><h3>Amarillo y marfil</h3></article><article><img loading="lazy" src="colombia-004.jpg" alt="Amarillo y café"><small>CL–004</small><h3>Amarillo y café</h3></article><article><img loading="lazy" src="colombia-005.jpg" alt="Café y corazón amarillo"><small>CL–005</small><h3>Café y corazón amarillo</h3></article></div><div class="grid gallery tono" id="tono-rosas" role="tabpanel" aria-labelledby="tab-rosas" tabindex="0"><article><img loading="lazy" src="colombia-006.jpg" alt="Corazón rosa"><small>CL–006</small><h3>Corazón rosa</h3></article><article><img loading="lazy" src="colombia-007.jpg" alt="Colibrí rosa"><small>CL–007</small><h3>Colibrí rosa</h3></article><article><img loading="lazy" src="colombia-008.jpg" alt="Rojo y marfil"><small>CL–008</small><h3>Rojo y marfil</h3></article><article><img loading="lazy" src="colombia-009.jpg" alt="Vino y durazno"><small>CL–009</small><h3>Vino y durazno</h3></article><article><img loading="lazy" src="colombia-010.jpg" alt="Vino y marfil"><small>CL–010</small><h3>Vino y marfil</h3></article><article><img loading="lazy" src="colombia-011.jpg" alt="Corazón vino"><small>CL–011</small><h3>Corazón vino</h3></article></div><div class="grid gallery tono" id="tono-lilas" role="tabpanel" aria-labelledby="tab-lilas" tabindex="0"><article><img loading="lazy" src="colombia-012.jpg" alt="Lila y blanco"><small>CL–012</small><h3>Lila y blanco</h3></article><article><img loading="lazy" src="colombia-013.jpg" alt="Lila"><small>CL–013</small><h3>Lila</h3></article><article><img loading="lazy" src="colombia-014.jpg" alt="Corazón celeste"><small>CL–014</small><h3>Corazón celeste</h3></article><article><img loading="lazy" src="colombia-015.jpg" alt="Corazones de menta"><small>CL–015</small><h3>Corazones de menta</h3></article><article><img loading="lazy" src="colombia-016.jpg" alt="Corazón oliva"><small>CL–016</small><h3>Corazón oliva</h3></article><article><img loading="lazy" src="colombia-017.jpg" alt="Colibrí verde"><small>CL–017</small><h3>Colibrí verde</h3></article></div><section class="customize" id="personalizacion"><h2>Opción de personalización</h2><div class="colores" aria-label="El mismo conjunto en distintos colores"><div class="colores-marco"><picture class="color-foto activa"><source srcset="conjunto-vino.webp" type="image/webp"><img src="conjunto-vino.jpg" width="960" height="1280" loading="lazy" alt="Collar, aretes y pulsera en vino y dorado"></picture><picture class="color-foto"><source srcset="conjunto-rosa.webp" type="image/webp"><img src="conjunto-rosa.jpg" width="960" height="1280" loading="lazy" alt="Collar, aretes y pulsera en rosa palo y dorado"></picture><picture class="color-foto"><source srcset="conjunto-lavanda.webp" type="image/webp"><img src="conjunto-lavanda.jpg" width="960" height="1280" loading="lazy" alt="Collar, aretes y pulsera en lavanda y dorado"></picture><picture class="color-foto"><source srcset="conjunto-azul.webp" type="image/webp"><img src="conjunto-azul.jpg" width="960" height="1280" loading="lazy" alt="Collar, aretes y pulsera en azul zafiro y dorado"></picture><picture class="color-foto"><source srcset="conjunto-verde.webp" type="image/webp"><img src="conjunto-verde.jpg" width="960" height="1280" loading="lazy" alt="Collar, aretes y pulsera en verde esmeralda y dorado"></picture></div><div class="colores-puntos" role="group" aria-label="Elegir color"><button type="button" class="punto" style="--c:#7a1f2e" aria-label="Vino" aria-pressed="true"></button><button type="button" class="punto" style="--c:#d98a98" aria-label="Rosa palo" aria-pressed="false"></button><button type="button" class="punto" style="--c:#b08ad4" aria-label="Lavanda" aria-pressed="false"></button><button type="button" class="punto" style="--c:#1f2f8f" aria-label="Azul zafiro" aria-pressed="false"></button><button type="button" class="punto" style="--c:#0f6b3a" aria-label="Verde esmeralda" aria-pressed="false"></button></div><p class="colores-nombre" aria-live="polite">Vino</p></div><div class="personaliza-texto"><p><strong>¿Te gustaría otra combinación de colores o un largo diferente?</strong></p><p>También puedes pedir tu collar con aretes y pulsera a juego.</p><p><a href="#contacto">Contáctanos para ver más opciones.</a></p><p class="descarga"><a href="Clamarios-Catalogo-Muestra.pdf" download>Descargar catálogo completo en PDF</a></p></div></section></section><footer id="contacto"><h2>Contáctanos</h2><p><a class="contact" href="https://wa.me/573007783299" aria-label="Contáctanos en Colombia por WhatsApp, +57 300 778 3299"><img width="25" height="25" src="whatsapp.svg" alt="WhatsApp"><span><img class="flag" width="27" height="18" src="flag-co.svg" alt="Bandera de Colombia"> Contáctanos en Colombia<small>+57 300 778 3299</small></span></a></p><p><a class="contact" href="https://wa.me/50764651371" aria-label="Contáctanos en Panamá por WhatsApp, +507 6465 1371"><img width="25" height="25" src="whatsapp.svg" alt="WhatsApp"><span><img class="flag" width="27" height="18" src="flag-pa.svg" alt="Bandera de Panamá"> Contáctanos en Panamá<small>+507 6465 1371</small></span></a></p></footer></main><script>
-(()=>{const h=document.querySelector('.portada'),b=document.querySelector('.bird');if(!h||!b)return;
-if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-let r=0;const set=(x,y)=>{cancelAnimationFrame(r);r=requestAnimationFrame(()=>{const q=h.getBoundingClientRect();h.style.setProperty('--mx',Math.max(-1,Math.min(1,((x-q.left)/q.width-.5)*2)).toFixed(3));h.style.setProperty('--my',Math.max(-1,Math.min(1,((y-q.top)/q.height-.5)*2)).toFixed(3))})};
-h.addEventListener('pointermove',e=>set(e.clientX,e.clientY));
-h.addEventListener('pointerleave',()=>{h.style.setProperty('--mx',0);h.style.setProperty('--my',0)});
-b.addEventListener('click',()=>{b.classList.remove('flutter');void b.offsetWidth;b.classList.add('flutter')});
-b.addEventListener('animationend',e=>{if(e.animationName==='flutter'){b.classList.remove('flutter');b.classList.add('ready')}});
-})();
-</script><script>
-(()=>{const box=document.querySelector('.colores');if(!box)return;
-const fotos=[...box.querySelectorAll('.color-foto')],puntos=[...box.querySelectorAll('.punto')],nombre=box.querySelector('.colores-nombre');
-const quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;let i=0,t=null,visible=true,encima=false;
-const ir=n=>{i=(n+fotos.length)%fotos.length;fotos.forEach((f,k)=>f.classList.toggle('activa',k===i));puntos.forEach((p,k)=>p.setAttribute('aria-pressed',k===i));nombre.textContent=puntos[i].getAttribute('aria-label')};
-const parar=()=>{clearInterval(t);t=null};
-const seguir=()=>{parar();if(!quieto&&visible&&!encima&&!document.hidden)t=setInterval(()=>ir(i+1),3400)};
-puntos.forEach((p,k)=>p.addEventListener('click',()=>{ir(k);seguir()}));
-box.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){encima=true;parar()}});
-box.addEventListener('pointerleave',()=>{encima=false;seguir()});
-document.addEventListener('visibilitychange',seguir);
-new IntersectionObserver(es=>{visible=es[0].isIntersecting;if(visible)fotos.forEach(f=>{f.querySelector('img').loading='eager'});seguir()},{threshold:.25}).observe(box);
-seguir();
-})();
-</script><script>
-(()=>{const a=document.querySelector('.aviso'),p=document.querySelector('.portada');if(!a)return;
-const mostrar=v=>{a.classList.toggle('visible',v);a.setAttribute('aria-hidden',String(!v))};
-const revisar=()=>{const lim=p?p.offsetTop+p.offsetHeight*.55:200;mostrar(scrollY>lim)};
+</header>
+
+<main>
+<ul class="beneficios" aria-label="Lo que distingue a nuestros collares">
+<li><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V12m0-1.5v-2a1.5 1.5 0 0 1 3 0V12m0-1a1.5 1.5 0 0 1 3 0v1.5m0 0a1.5 1.5 0 0 1 3 0V16a6 6 0 0 1-6 6h-1.2a6 6 0 0 1-4.6-2.2L3.5 15.5a1.6 1.6 0 0 1 2.4-2.1L8 15.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Hechos a mano</li>
+<li><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M5.6 5.6l12.8 12.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>Sin piezas metálicas</li>
+<li><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 1.8-.8 1.8-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-1 .8-1.7 1.8-1.7H16a5 5 0 0 0 5-5c0-4-4-7.2-9-7.2z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><circle cx="7.5" cy="11" r="1.2" fill="currentColor"/><circle cx="10" cy="7" r="1.2" fill="currentColor"/><circle cx="14.5" cy="7" r="1.2" fill="currentColor"/></svg>Personalizables</li>
+</ul>
+
+<section class="seccion coleccion" id="colombia" aria-labelledby="t-coleccion">
+<div class="contenedor">
+<h2 class="titulo" id="t-coleccion">Colección de collares</h2>
+<p class="bajada">Elige un tono y toca cualquier collar para verlo en grande y pedirlo por WhatsApp.</p>
+<div class="tonos" role="tablist" aria-label="Elegir tonos"><button type="button" role="tab" id="tab-arena" aria-controls="tono-arena" aria-selected="true" tabindex="0"><span class="muestra" style="--a:#d9bf94;--b:#f0b48a;--c:#f2c230" aria-hidden="true"></span>Arena, durazno y amarillos</button><button type="button" role="tab" id="tab-rosas" aria-controls="tono-rosas" aria-selected="false" tabindex="-1"><span class="muestra" style="--a:#eaa3b2;--b:#c0262d;--c:#6e1a2b" aria-hidden="true"></span>Rosas, rojos y vinos</button><button type="button" role="tab" id="tab-lilas" aria-controls="tono-lilas" aria-selected="false" tabindex="-1"><span class="muestra" style="--a:#b79ad8;--b:#7fb2e5;--c:#3f8a55" aria-hidden="true"></span>Lilas, azules y verdes</button></div>
+<ul class="productos tono" id="tono-arena" role="tabpanel" aria-labelledby="tab-arena" tabindex="0"><li class="producto"><button type="button" class="producto-btn" data-img="colombia-001.jpg" data-codigo="CL–001" data-nombre="Corazón arena" data-tono="Arena, durazno y amarillos"><span class="producto-foto"><img src="colombia-001.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Corazón arena"></span><span class="producto-codigo">CL–001</span><span class="producto-nombre">Corazón arena</span></button></li><li class="producto"><button type="button" class="producto-btn" data-img="colombia-002.jpg" data-codigo="CL–002" data-nombre="Durazno y marfil" data-tono="Arena, durazno y amarillos"><span class="producto-foto"><img src="colombia-002.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Durazno y marfil"></span><span class="producto-codigo">CL–002</span><span class="producto-nombre">Durazno y marfil</span></button></li><li class="producto"><button type="button" class="producto-btn" data-img="colombia-003.jpg" data-codigo="CL–003" data-nombre="Amarillo y marfil" data-tono="Arena, durazno y amarillos"><span class="producto-foto"><img src="colombia-003.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Amarillo y marfil"></span><span class="producto-codigo">CL–003</span><span class="producto-nombre">Amarillo y marfil</span></button></li><li class="producto"><button type="button" class="producto-btn" data-img="colombia-004.jpg" data-codigo="CL–004" data-nombre="Amarillo y café" data-tono="Arena, durazno y amarillos"><span class="producto-foto"><img src="colombia-004.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Amarillo y café"></span><span class="producto-codigo">CL–004</span><span class="producto-nombre">Amarillo y café</span></button></li><li class="producto"><button type="button" class="producto-btn" data-img="colombia-005.jpg" data-codigo="CL–005" data-nombre="Café y corazón amarillo" data-tono="Arena, durazno y amarillos"><span class="producto-foto"><img src="colombia-005.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Café y corazón amarillo"></span><span class="producto-codigo">CL–005</span><span class="producto-nombre">Café y corazón amarillo</span></button></li></ul><ul class="productos tono" id="tono-rosas" role="tabpanel" aria-labelledby="tab-rosas" tabindex="0"><li class="producto"><button type="button" class="producto-btn" data-img="colombia-006.jpg" data-codigo="CL–006" data-nombre="Corazón rosa" data-tono="Rosas, rojos y vinos"><span class="producto-foto"><img src="colombia-006.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Corazón rosa"></span><span class="producto-codigo">CL–006</span><span class="producto-nombre">Corazón rosa</span></button></li><li class="producto"><button type="button" class="producto-btn" data-img="colombia-007.jpg" data-codigo="CL–007" data-nombre="Colibrí rosa" data-tono="Rosas, rojos y vinos"><span class="producto-foto"><img src="colombia-007.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Colibrí rosa"></span><span class="producto-codigo">CL–007</span><span class="producto-nombre">Colibrí rosa</span></button></li><li class="producto"><button type="button" class="producto-btn" data-img="colombia-008.jpg" data-codigo="CL–008" data-nombre="Rojo y marfil" data-tono="Rosas, rojos y vinos"><span class="producto-foto"><img src="colombia-008.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Rojo y marfil"></span><span class="producto-codigo">CL–008</span><span class="producto-nombre">Rojo y marfil</span></button></li><li class="producto"><button type="button" class="producto-btn" data-img="colombia-009.jpg" data-codigo="CL–009" data-nombre="Vino y durazno" data-tono="Rosas, rojos y vinos"><span class="producto-foto"><img src="colombia-009.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Vino y durazno"></span><span class="producto-codigo">CL–009</span><span class="producto-nombre">Vino y durazno</span></button></li><li class="producto"><button type="button" class="producto-btn" data-img="colombia-010.jpg" data-codigo="CL–010" data-nombre="Vino y marfil" data-tono="Rosas, rojos y vinos"><span class="producto-foto"><img src="colombia-010.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Vino y marfil"></span><span class="producto-codigo">CL–010</span><span class="producto-nombre">Vino y marfil</span></button></li><li class="producto"><button type="button" class="producto-btn" data-img="colombia-011.jpg" data-codigo="CL–011" data-nombre="Corazón vino" data-tono="Rosas, rojos y vinos"><span class="producto-foto"><img src="colombia-011.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Corazón vino"></span><span class="producto-codigo">CL–011</span><span class="producto-nombre">Corazón vino</span></button></li></ul><ul class="productos tono" id="tono-lilas" role="tabpanel" aria-labelledby="tab-lilas" tabindex="0"><li class="producto"><button type="button" class="producto-btn" data-img="colombia-012.jpg" data-codigo="CL–012" data-nombre="Lila y blanco" data-tono="Lilas, azules y verdes"><span class="producto-foto"><img src="colombia-012.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Lila y blanco"></span><span class="producto-codigo">CL–012</span><span class="producto-nombre">Lila y blanco</span></button></li><li class="producto"><button type="button" class="producto-btn" data-img="colombia-013.jpg" data-codigo="CL–013" data-nombre="Lila" data-tono="Lilas, azules y verdes"><span class="producto-foto"><img src="colombia-013.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Lila"></span><span class="producto-codigo">CL–013</span><span class="producto-nombre">Lila</span></button></li><li class="producto"><button type="button" class="producto-btn" data-img="colombia-014.jpg" data-codigo="CL–014" data-nombre="Corazón celeste" data-tono="Lilas, azules y verdes"><span class="producto-foto"><img src="colombia-014.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Corazón celeste"></span><span class="producto-codigo">CL–014</span><span class="producto-nombre">Corazón celeste</span></button></li><li class="producto"><button type="button" class="producto-btn" data-img="colombia-015.jpg" data-codigo="CL–015" data-nombre="Corazones de menta" data-tono="Lilas, azules y verdes"><span class="producto-foto"><img src="colombia-015.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Corazones de menta"></span><span class="producto-codigo">CL–015</span><span class="producto-nombre">Corazones de menta</span></button></li><li class="producto"><button type="button" class="producto-btn" data-img="colombia-016.jpg" data-codigo="CL–016" data-nombre="Corazón oliva" data-tono="Lilas, azules y verdes"><span class="producto-foto"><img src="colombia-016.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Corazón oliva"></span><span class="producto-codigo">CL–016</span><span class="producto-nombre">Corazón oliva</span></button></li><li class="producto"><button type="button" class="producto-btn" data-img="colombia-017.jpg" data-codigo="CL–017" data-nombre="Colibrí verde" data-tono="Lilas, azules y verdes"><span class="producto-foto"><img src="colombia-017.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Colibrí verde"></span><span class="producto-codigo">CL–017</span><span class="producto-nombre">Colibrí verde</span></button></li></ul>
+</div>
+</section>
+
+<section class="seccion personaliza" id="personalizacion" aria-labelledby="t-personaliza">
+<div class="contenedor">
+<h2 class="titulo" id="t-personaliza">Opción de personalización</h2>
+<div class="colores" aria-label="El mismo conjunto en distintos colores"><div class="colores-marco"><picture class="color-foto activa"><source srcset="conjunto-vino.webp" type="image/webp"><img src="conjunto-vino.jpg" width="960" height="1280" loading="lazy" alt="Collar, aretes y pulsera en vino y dorado"></picture><picture class="color-foto"><source srcset="conjunto-rosa.webp" type="image/webp"><img src="conjunto-rosa.jpg" width="960" height="1280" loading="lazy" alt="Collar, aretes y pulsera en rosa palo y dorado"></picture><picture class="color-foto"><source srcset="conjunto-lavanda.webp" type="image/webp"><img src="conjunto-lavanda.jpg" width="960" height="1280" loading="lazy" alt="Collar, aretes y pulsera en lavanda y dorado"></picture><picture class="color-foto"><source srcset="conjunto-azul.webp" type="image/webp"><img src="conjunto-azul.jpg" width="960" height="1280" loading="lazy" alt="Collar, aretes y pulsera en azul zafiro y dorado"></picture><picture class="color-foto"><source srcset="conjunto-verde.webp" type="image/webp"><img src="conjunto-verde.jpg" width="960" height="1280" loading="lazy" alt="Collar, aretes y pulsera en verde esmeralda y dorado"></picture></div><div class="colores-puntos" role="group" aria-label="Elegir color"><button type="button" class="punto" style="--c:#7a1f2e" aria-label="Vino" aria-pressed="true"></button><button type="button" class="punto" style="--c:#d98a98" aria-label="Rosa palo" aria-pressed="false"></button><button type="button" class="punto" style="--c:#b08ad4" aria-label="Lavanda" aria-pressed="false"></button><button type="button" class="punto" style="--c:#1f2f8f" aria-label="Azul zafiro" aria-pressed="false"></button><button type="button" class="punto" style="--c:#0f6b3a" aria-label="Verde esmeralda" aria-pressed="false"></button></div><p class="colores-nombre" aria-live="polite">Vino</p></div>
+<div class="personaliza-texto">
+<p class="pregunta">¿Te gustaría otra combinación de colores o un largo diferente?</p>
+<p class="bajada">También puedes pedir tu collar con aretes y pulsera a juego.</p>
+<div class="acciones">
+<a class="boton boton-lleno" href="#contacto">Contáctanos para ver más opciones</a>
+</div>
+<a class="descarga" href="Clamarios-Catalogo-Muestra.pdf" download><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Descargar catálogo completo en PDF</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<section class="seccion contacto" id="contacto" aria-labelledby="t-contacto">
+<div class="contenedor">
+<h2 class="titulo" id="t-contacto">Contáctanos</h2>
+<p class="bajada">Escríbenos por WhatsApp y te ayudamos con tu pedido.</p>
+<div class="contactos">
+<a class="contacto-btn" href="https://wa.me/573007783299" aria-label="Contáctanos en Colombia por WhatsApp, +57 300 778 3299"><img src="whatsapp.svg" width="24" height="24" alt=""><span><span><img class="flag" width="27" height="18" src="flag-co.svg" alt=""> Contáctanos en Colombia</span><small>+57 300 778 3299</small></span><svg class="flecha" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a class="contacto-btn" href="https://wa.me/50764651371" aria-label="Contáctanos en Panamá por WhatsApp, +507 6465 1371"><img src="whatsapp.svg" width="24" height="24" alt=""><span><span><img class="flag" width="27" height="18" src="flag-pa.svg" alt=""> Contáctanos en Panamá</span><small>+507 6465 1371</small></span><svg class="flecha" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</div>
+</div>
+</section>
+<p class="pie">© 2026 Accesorios Clamarios · by Claudia Rivera</p>
+</footer>
+
+<a class="flotante" href="#contacto" aria-label="Escríbenos por WhatsApp"><img src="whatsapp.svg" width="26" height="26" alt=""><span class="etiqueta">Escríbenos</span></a>
+
+<dialog class="detalle" aria-labelledby="d-nombre">
+<div class="detalle-foto">
+<img width="675" height="900" alt="">
+<button type="button" class="nav-foto prev" aria-label="Collar anterior"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<button type="button" class="nav-foto next" aria-label="Collar siguiente"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</div>
+<div class="detalle-info">
+<p class="detalle-codigo"></p>
+<h3 class="detalle-nombre" id="d-nombre"></h3>
+<p class="detalle-tono"></p>
+<p class="detalle-pedir">Pídelo por WhatsApp:</p>
+<div class="detalle-acciones">
+<a class="boton boton-lleno" data-wa="573007783299" href="https://wa.me/573007783299" target="_blank" rel="noopener"><img src="whatsapp.svg" width="24" height="24" alt=""> Pedir en Colombia</a>
+<a class="boton boton-contorno" data-wa="50764651371" href="https://wa.me/50764651371" target="_blank" rel="noopener" style="text-transform:none;letter-spacing:.02em"><img src="whatsapp.svg" width="24" height="24" alt="" style="filter:brightness(.55)"> Escribir desde Panamá</a>
+</div>
+</div>
+<button type="button" class="cerrar" aria-label="Cerrar"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+</dialog>
+
+<script>
+(()=>{const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+const quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const raiz=document.documentElement,portada=$('.portada'),aviso=$('.aviso'),flot=$('.flotante'),contacto=$('#contacto');
+
+/* Aviso + botón flotante */
+const medir=()=>raiz.style.setProperty('--aviso-h',(aviso&&aviso.classList.contains('visible')?aviso.offsetHeight:0)+'px');
+const mostrarAviso=v=>{if(!aviso)return;aviso.classList.toggle('visible',v);aviso.setAttribute('aria-hidden',String(!v));medir()};
+const revisar=()=>{const pasado=scrollY>(portada?portada.offsetTop+portada.offsetHeight*.55:200);mostrarAviso(pasado);
+if(flot){const enContacto=contacto&&contacto.getBoundingClientRect().top<innerHeight*.85;flot.classList.toggle('visible',pasado&&!enContacto)}};
 addEventListener('scroll',revisar,{passive:true});addEventListener('resize',revisar);
-document.querySelectorAll('a[href="#colombia"]').forEach(l=>l.addEventListener('click',()=>mostrar(true)));
-revisar();})();
-</script><script>
-(()=>{const lista=document.querySelector('.tonos');if(!lista)return;
-const tabs=[...lista.querySelectorAll('[role=tab]')],paneles=tabs.map(t=>document.getElementById(t.getAttribute('aria-controls')));
-const aviso=document.querySelector('.aviso'),region=document.getElementById('colombia');
-const medir=()=>document.documentElement.style.setProperty('--aviso-h',(aviso?aviso.offsetHeight:0)+'px');
-medir();addEventListener('resize',medir);
+$$('a[href="#colombia"]').forEach(l=>l.addEventListener('click',()=>mostrarAviso(true)));
+revisar();
+
+/* Colibrí */
+const b=$('.bird');if(portada&&b&&!quieto){let r=0;
+const set=(x,y)=>{cancelAnimationFrame(r);r=requestAnimationFrame(()=>{const q=portada.getBoundingClientRect();portada.style.setProperty('--mx',Math.max(-1,Math.min(1,((x-q.left)/q.width-.5)*2)).toFixed(3));portada.style.setProperty('--my',Math.max(-1,Math.min(1,((y-q.top)/q.height-.5)*2)).toFixed(3))})};
+portada.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')set(e.clientX,e.clientY)});
+portada.addEventListener('pointerleave',()=>{portada.style.setProperty('--mx',0);portada.style.setProperty('--my',0)});
+b.addEventListener('click',()=>{b.classList.remove('flutter');void b.offsetWidth;b.classList.add('flutter')});
+b.addEventListener('animationend',e=>{if(e.animationName==='flutter'){b.classList.remove('flutter');b.classList.add('ready')}})}
+
+/* Tonos */
+const lista=$('.tonos'),region=$('#colombia');if(lista){
+const tabs=$$('[role=tab]',lista),paneles=tabs.map(t=>document.getElementById(t.getAttribute('aria-controls')));
 const elegir=(k,foco,usuario=true)=>{tabs.forEach((t,j)=>{const on=j===k;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;paneles[j].hidden=!on;paneles[j].classList.toggle('entra',on)});
-if(!usuario)return;if(foco)tabs[k].focus({preventScroll:true});const bt=tabs[k];lista.scrollTo({left:bt.offsetLeft-lista.clientWidth/2+bt.offsetWidth/2,behavior:'smooth'});
-const tope=lista.getBoundingClientRect().top;if(region&&region.getBoundingClientRect().top<0&&tope<=parseFloat(getComputedStyle(lista).top)+1)region.scrollIntoView({behavior:'smooth'})};
+if(!usuario)return;if(foco)tabs[k].focus({preventScroll:true});const bt=tabs[k];lista.scrollTo({left:bt.offsetLeft-lista.clientWidth/2+bt.offsetWidth/2,behavior:quieto?'auto':'smooth'});
+const pegado=lista.getBoundingClientRect().top<=parseFloat(getComputedStyle(lista).top)+1;if(region&&pegado&&region.getBoundingClientRect().top<0)region.scrollIntoView({behavior:quieto?'auto':'smooth'})};
 tabs.forEach((t,j)=>{t.addEventListener('click',()=>elegir(j));t.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();elegir((j+d+tabs.length)%tabs.length,true)}else if(e.key==='Home'){e.preventDefault();elegir(0,true)}else if(e.key==='End'){e.preventDefault();elegir(tabs.length-1,true)}})});
-elegir(0,false,false);})();
-</script></html>
+elegir(0,false,false)}
+
+/* Colores de personalización */
+const box=$('.colores');if(box){const fotos=$$('.color-foto',box),puntos=$$('.punto',box),nombre=$('.colores-nombre',box);let i=0,t=null,visible=true,encima=false;
+const ir=n=>{i=(n+fotos.length)%fotos.length;fotos.forEach((f,k)=>f.classList.toggle('activa',k===i));puntos.forEach((p,k)=>p.setAttribute('aria-pressed',k===i));nombre.textContent=puntos[i].getAttribute('aria-label')};
+const parar=()=>{clearInterval(t);t=null};const seguir=()=>{parar();if(!quieto&&visible&&!encima&&!document.hidden)t=setInterval(()=>ir(i+1),3400)};
+puntos.forEach((p,k)=>p.addEventListener('click',()=>{ir(k);seguir()}));
+box.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){encima=true;parar()}});box.addEventListener('pointerleave',()=>{encima=false;seguir()});
+document.addEventListener('visibilitychange',seguir);
+if('IntersectionObserver'in window)new IntersectionObserver(es=>{visible=es[0].isIntersecting;if(visible)fotos.forEach(f=>{f.querySelector('img').loading='eager'});seguir()},{threshold:.25}).observe(box);
+seguir()}
+
+/* Detalle del collar */
+const dlg=$('.detalle');if(dlg&&dlg.showModal){const img=$('.detalle-foto img',dlg),cod=$('.detalle-codigo',dlg),nom=$('.detalle-nombre',dlg),ton=$('.detalle-tono',dlg),wa=$$('[data-wa]',dlg);
+let grupo=[],pos=0,origen=null;
+const pintar=()=>{const d=grupo[pos].dataset;img.src=d.img;img.alt=d.nombre;cod.textContent=d.codigo;nom.textContent=d.nombre;ton.textContent='Tonos: '+d.tono.toLowerCase();
+const msg='Hola, me interesa el collar '+d.codigo+' '+d.nombre+' de Clamarios.';wa.forEach(a=>a.href='https://wa.me/'+a.dataset.wa+'?text='+encodeURIComponent(msg))};
+const abrir=btn=>{origen=btn;grupo=$$('.producto-btn',btn.closest('.productos'));pos=grupo.indexOf(btn);pintar();dlg.showModal();document.body.style.overflow='hidden'};
+const mover=d=>{pos=(pos+d+grupo.length)%grupo.length;pintar()};
+$$('.producto-btn').forEach(b=>b.addEventListener('click',()=>abrir(b)));
+$('.cerrar',dlg).addEventListener('click',()=>dlg.close());
+$('.nav-foto.prev',dlg).addEventListener('click',()=>mover(-1));$('.nav-foto.next',dlg).addEventListener('click',()=>mover(1));
+dlg.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')mover(-1);if(e.key==='ArrowRight')mover(1)});
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener('close',()=>{document.body.style.overflow='';if(origen)origen.focus({preventScroll:true})});
+let x0=null;const foto=$('.detalle-foto',dlg);foto.addEventListener('pointerdown',e=>{x0=e.clientX});foto.addEventListener('pointerup',e=>{if(x0!==null){const dx=e.clientX-x0;if(Math.abs(dx)>40)mover(dx<0?1:-1)}x0=null})}
+})();
+</script>
+</body>
+</html>
