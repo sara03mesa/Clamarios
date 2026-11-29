@@ -152,7 +152,7 @@ p{margin:0}
 .detalle-tono{font:15px var(--sans);color:var(--suave)}
 .detalle-colores{margin-top:8px;padding:14px 0 0;min-width:0;border-top:1px solid var(--borde);border-bottom:1px solid var(--borde)}
 .detalle-label{font:13px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--suave)}
-.detalle-minis{display:flex;gap:8px;padding:10px 4px 12px;margin:0 -4px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:var(--borde) transparent;-webkit-overflow-scrolling:touch}
+.detalle-minis{position:relative;display:flex;gap:8px;padding:10px 4px 12px;margin:0 -4px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:var(--borde) transparent;-webkit-overflow-scrolling:touch}
 .mini{flex:none;scroll-snap-align:center}
 .mini.nuevo-tono{margin-left:10px;position:relative}
 .mini.nuevo-tono::before{content:"";position:absolute;left:-10px;top:15%;bottom:15%;width:1px;background:var(--borde)}
@@ -335,7 +335,7 @@ const minis=$$('.mini',caja);
 const pintar=(suave=true)=>{const d=todos[pos].dataset;img.src=d.img;img.alt=d.nombre;cod.textContent=d.codigo;nom.textContent=d.nombre;ton.textContent='Tonos: '+d.tono.toLowerCase();
 minis.forEach((m,k)=>m.setAttribute('aria-current',k===pos));const m=minis[pos];caja.scrollTo({left:m.offsetLeft-caja.clientWidth/2+m.offsetWidth/2,behavior:suave&&!quieto?'smooth':'auto'});
 const msg='Hola, me interesa el collar '+d.codigo+' '+d.nombre+' de Clamarios.';wa.forEach(a=>a.href='https://wa.me/'+a.dataset.wa+'?text='+encodeURIComponent(msg))};
-const abrir=btn=>{origen=btn;pos=todos.indexOf(btn);minis.forEach(m=>{m.querySelector('img').loading='eager'});dlg.showModal();pintar(false);document.body.style.overflow='hidden'};
+const abrir=btn=>{origen=btn;pos=todos.indexOf(btn);minis.forEach(m=>{m.querySelector('img').loading='eager'});dlg.showModal();pintar(false);requestAnimationFrame(()=>pintar(false));document.body.style.overflow='hidden'};
 const mover=d=>{pos=(pos+d+todos.length)%todos.length;pintar()};
 todos.forEach(b=>b.addEventListener('click',()=>abrir(b)));
 $('.cerrar',dlg).addEventListener('click',()=>dlg.close());
